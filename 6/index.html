@@ -1,0 +1,1149 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+<!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width,initial-scale=1, maximum-scale=1.0, user-scalable=no">
+  <title>Contrato de Crédito</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Outfit:wght@400;500;600;700&amp;family=Sora:wght@700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0F003D;
+      --accent: #FE690A;
+      --accent-yellow: #FFC000;
+      --accent-gold: #FDAC17;
+      --primary-deep: #000634;
+      --primary-light: #E8EAF6;
+      --green-primary: #111827;
+      --green-dark: #1F2937;
+      --green-darker: #374151;
+      --bg: #F5F5F5;
+      --card: #fff;
+      --muted: #6b7280;
+      --success: #16A34A;
+      --danger: #ef4444;
+      --radius: 14px;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #FFFFFF;
+      color: #111827;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding-top: 72px;
+    }
+
+    header.header {
+      background: #FFFFFF;
+      padding: 14px 0;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 1px 0 #E5E7EB;
+    }
+
+    .header-content {
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .menu-icon {
+      width: 40px;
+      height: 40px;
+      background: #F3F4F6;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: 1px solid #E5E7EB;
+    }
+
+    .menu-icon:hover {
+      background: #E5E7EB;
+      transform: scale(1.05);
+    }
+
+    .menu-icon svg {
+      width: 18px;
+      height: 18px;
+      color: #0F003D;
+      stroke-width: 2.5;
+    }
+
+    .header-logo { height:36px; width:auto; }
+
+    .logo-cred {
+      font-family: 'Sora', 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: #111827;
+      letter-spacing: -0.5px;
+      line-height: 1;
+    }
+
+    .logo-diamond {
+      width: 7px;
+      height: 7px;
+      background: #FFC000;
+      transform: rotate(45deg);
+      margin: 0 8px;
+      border-radius: 1.5px;
+      flex-shrink: 0;
+    }
+
+    .logo-on {
+      font-family: 'Sora', 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: #0F003D;
+      letter-spacing: -0.5px;
+      line-height: 1;
+    }
+
+    .logo-tagline {
+      font-family: 'DM Sans', 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 7px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #6B7280;
+      margin-top: 1px;
+    }
+
+    .user-info {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 1px;
+    }
+
+    .user-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: #111827;
+      max-width: 120px;
+    }
+
+    .user-cpf {
+      font-size: 11px;
+      color: #6B7280;
+      letter-spacing: 0.3px;
+    }
+
+    .user-icon-wrapper {
+      width: 40px;
+      height: 40px;
+      background: #E8EAF6;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #0F003D;
+      color: #0F003D;
+    }
+
+    .user-icon-wrapper svg {
+      width: 20px;
+      height: 20px;
+      color: #0F003D;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 20px;
+      flex: 1;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: 0 8px 28px rgba(26, 58, 58, 0.1);
+      padding: 20px;
+      border: 1px solid rgba(26, 58, 58, 0.08);
+    }
+
+    h1 {
+      font-size: 1.25rem;
+      margin: 0 0 8px;
+      color: #111827;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    p.lead {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.95rem
+    }
+
+    .card#stepConsent {
+      text-align: center;
+      border: none;
+      box-shadow: none;
+      background: transparent;
+      padding: 0;
+    }
+    #stepConsent h1 { text-align: center; font-size: 1.5rem; }
+    #stepConsent p.lead { text-align: center; font-size: 1.05rem; line-height: 1.5; }
+
+    .consent-list {
+      display: grid;
+      gap: 0;
+      margin: 18px 0 0;
+      text-align: left;
+    }
+
+    .consent-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: transparent;
+      border: none;
+      border-top: 1px solid #EEF0F2;
+      padding: 16px 2px;
+    }
+
+    .consent-item:first-child { border-top: none; }
+
+    .consent-icon {
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .consent-icon svg {
+      width: 22px;
+      height: 22px;
+      stroke-width: 2;
+    }
+
+    .consent-icon.green { background: #DCFCE7; color: #16A34A; }
+    .consent-icon.blue { background: #DBEAFE; color: #2563EB; }
+    .consent-icon.orange { background: #FEF3C7; color: #D97706; }
+
+    .consent-item strong {
+      display: block;
+      color: #111827;
+      font-size: 16.5px;
+      margin-bottom: 3px;
+    }
+
+    .consent-item .small {
+      color: #6B7280;
+      font-size: 14.5px;
+      line-height: 1.5;
+    }
+
+    #stepConsent .lgpd-note {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 13.5px;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px
+    }
+
+    .btn {
+      flex: 1;
+      padding: 15px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      font-family: 'DM Sans', sans-serif;
+      transition: all 0.2s ease;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(254, 105, 10, .25);
+    }
+
+    .btn.primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(254, 105, 10, .35);
+      background: #FDAC17;
+    }
+
+    .btn.ghost {
+      background: transparent;
+      color: #111827;
+      border: 2px solid #E5E7EB
+    }
+
+    .btn.ghost:hover {
+      background: #F3F4F6;
+    }
+
+    /* ===== Verificação facial em tela cheia ===== */
+    .cam-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 3000;
+      background: #000;
+      overflow: hidden;
+    }
+    .cam-screen.hidden { display: none !important; }
+
+    .cam-screen video,
+    .cam-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scaleX(-1);
+    }
+    .cam-photo.hidden { display: none !important; }
+
+    .cam-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%);
+    }
+
+    .cam-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 18px 0;
+    }
+    .cam-back {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(0,0,0,.4);
+      border: none;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .cam-back svg { width: 22px; height: 22px; }
+    .cam-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(13, 70, 50, .45);
+      color: #34D399;
+      border: 1px solid rgba(52, 211, 153, .5);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .cam-status .cam-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34D399;
+      box-shadow: 0 0 8px #34D399;
+    }
+    .cam-status svg { width: 15px; height: 15px; stroke-width: 3; }
+
+    .cam-guide {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .cam-frame {
+      position: relative;
+      width: 270px;
+      height: 340px;
+    }
+    .cam-oval {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 230px;
+      height: 290px;
+      border-radius: 50%;
+      border: 3px solid rgba(255,255,255,.92);
+      box-shadow: 0 0 0 3px rgba(18, 133, 119, .85), 0 0 60px rgba(0,0,0,.35);
+    }
+    .cam-bracket {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      border: 3px solid #16A38C;
+    }
+    .cam-bracket.tl { top: 0; left: 0; border-right: none; border-bottom: none; border-top-left-radius: 8px; }
+    .cam-bracket.tr { top: 0; right: 0; border-left: none; border-bottom: none; border-top-right-radius: 8px; }
+    .cam-bracket.bl { bottom: 0; left: 0; border-right: none; border-top: none; border-bottom-left-radius: 8px; }
+    .cam-bracket.br { bottom: 0; right: 0; border-left: none; border-top: none; border-bottom-right-radius: 8px; }
+
+    .cam-bottom {
+      padding: 0 22px 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .cam-instruction {
+      color: #fff;
+      font-size: 16px;
+      font-weight: 500;
+      text-align: center;
+      text-shadow: 0 1px 8px rgba(0,0,0,.7);
+      margin: 0 0 8px;
+    }
+    .cam-secure {
+      color: rgba(255,255,255,.82);
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-shadow: 0 1px 8px rgba(0,0,0,.7);
+      margin: 0 0 16px;
+    }
+    .cam-secure svg { width: 13px; height: 13px; }
+    .cam-actions {
+      position: relative;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 76px;
+    }
+    .cam-shutter {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      background: #fff;
+      border: 4px solid rgba(255,255,255,.55);
+      cursor: pointer;
+      box-shadow: 0 4px 18px rgba(0,0,0,.45), inset 0 0 0 2px rgba(0,0,0,.06);
+      transition: transform 0.12s ease;
+    }
+    .cam-shutter:active { transform: scale(.93); }
+    .cam-reset {
+      position: absolute;
+      left: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: rgba(0,0,0,.4);
+      border: none;
+      color: #fff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .cam-reset svg { width: 22px; height: 22px; }
+
+    .cam-preview-actions {
+      display: flex;
+      gap: 12px;
+      width: 100%;
+    }
+    .cam-preview-actions.hidden { display: none !important; }
+    .cam-preview-actions .btn {
+      flex: 1;
+      padding: 16px;
+      font-size: 16px;
+      border-radius: 14px;
+    }
+    .cam-preview-actions .btn.ghost {
+      background: rgba(255,255,255,.16);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,.35);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .cam-preview-actions .btn.ghost:hover { background: rgba(255,255,255,.26); }
+    .cam-preview-actions .btn.primary { background: var(--accent); color: #fff; }
+
+    .cam-error {
+      color: #fca5a5;
+      font-size: 13px;
+      text-align: center;
+      text-shadow: 0 1px 6px rgba(0,0,0,.6);
+    }
+    .cam-error.hidden { display: none !important; }
+
+    /* ===== Validação da identidade ===== */
+    .vf-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 4000;
+      background: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 24px;
+    }
+    .vf-overlay.hidden { display: none !important; }
+    .vf-view {
+      width: 100%;
+      max-width: 360px;
+      text-align: center;
+      animation: vfFade .4s ease;
+    }
+    .vf-view.hidden { display: none !important; }
+    @keyframes vfFade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .vf-face {
+      position: relative;
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .vf-face::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 4px solid #EEF1F4;
+    }
+    .vf-face-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 4px solid transparent;
+      border-top-color: #0E9F77;
+      border-right-color: #0E9F77;
+      animation: vfSpin 1s linear infinite;
+    }
+    .vf-face-smile {
+      width: 52px;
+      height: 52px;
+      color: #0E9F77;
+    }
+    @keyframes vfSpin { to { transform: rotate(360deg); } }
+
+    .vf-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #111827;
+      margin: 0 0 8px;
+    }
+    .vf-sub {
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: #6B7280;
+      margin: 0 auto 26px;
+      max-width: 320px;
+    }
+
+    .vf-steps {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      margin-bottom: 22px;
+    }
+    .vf-step {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 2px;
+      border-top: 1px solid #EEF0F2;
+      transition: opacity .3s ease;
+    }
+    .vf-step:first-child { border-top: none; }
+    .vf-step-icon {
+      flex: 0 0 34px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #F3F4F6;
+      border: 1.5px solid #E5E7EB;
+    }
+    .vf-step-icon .vf-check {
+      width: 18px;
+      height: 18px;
+      color: #C4C9D0;
+    }
+    .vf-step-icon .vf-spinner {
+      display: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2.5px solid #C9E8DD;
+      border-top-color: #0E9F77;
+      animation: vfSpin .8s linear infinite;
+    }
+    .vf-step strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: #9CA3AF;
+      margin-bottom: 1px;
+    }
+    .vf-step .vf-step-text span {
+      font-size: 13px;
+      color: #9CA3AF;
+    }
+
+    /* Estado: concluído */
+    .vf-step.done .vf-step-icon {
+      background: #DCFCE7;
+      border-color: #BBF7D0;
+    }
+    .vf-step.done .vf-step-icon .vf-check { color: #16A34A; }
+    .vf-step.done strong { color: #0E9F77; }
+
+    /* Estado: em andamento */
+    .vf-step.active .vf-step-icon {
+      background: #fff;
+      border-color: #C9E8DD;
+    }
+    .vf-step.active .vf-step-icon .vf-check { display: none; }
+    .vf-step.active .vf-step-icon .vf-spinner { display: block; }
+    .vf-step.active strong { color: #111827; }
+
+    .vf-secure {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: #9CA3AF;
+      margin: 0;
+    }
+    .vf-secure svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+    /* Sucesso */
+    .vf-success-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: #DCFCE7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 22px;
+      animation: vfPop .4s ease;
+    }
+    .vf-success-icon svg { width: 44px; height: 44px; color: #16A34A; }
+    @keyframes vfPop { 0% { transform: scale(.6); opacity: 0; } 60% { transform: scale(1.08); } 100% { transform: scale(1); opacity: 1; } }
+    .vf-redirect {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 13.5px;
+      color: #9CA3AF;
+      margin: 18px 0 0;
+    }
+    .vf-mini-spinner {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid #D1D5DB;
+      border-top-color: #0E9F77;
+      animation: vfSpin .8s linear infinite;
+    }
+
+    .small {
+      font-size: 0.88rem;
+      color: var(--muted)
+    }
+
+    .danger {
+      color: var(--danger)
+    }
+
+    .success {
+      color: var(--success)
+    }
+
+    .hidden {
+      display: none !important
+    }
+
+    footer.site-footer {
+      margin-top: auto;
+      background: #FFFFFF;
+      color: #6B7280;
+      padding: 24px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-top: 1px solid #E5E7EB;
+    }
+
+    .footer-inner {
+      max-width: 420px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      user-select: none;
+    }
+
+    .footer-logo .fl-cred {
+      font-family: 'Sora', 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #6B7280;
+      letter-spacing: -0.5px;
+    }
+
+    .footer-logo .fl-diamond {
+      width: 5px;
+      height: 5px;
+      background: #6B7280;
+      transform: rotate(45deg);
+      margin: 0 6px;
+      border-radius: 1px;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    .footer-logo .fl-on {
+      font-family: 'Sora', 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #0F003D;
+      letter-spacing: -0.5px;
+    }
+
+    footer small {
+      font-size: 11px;
+      opacity: 0.75;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    footer small strong {
+      color: #000634;
+      font-weight: 600;
+    }
+    .footer-badges { display: flex; align-items: center; gap: 16px; margin-top: 4px; }
+    .footer-badges span { display: flex; align-items: center; gap: 4px; font-size: 10px; color: #9CA3AF; font-weight: 500; }
+    .footer-badges svg { width: 12px; height: 12px; color: #9CA3AF; }
+
+    @media (max-width:420px) {
+      .guide .ring {
+        width: 180px;
+        height: 210px
+      }
+
+      .card {
+        margin: 10px;
+        padding: 16px;
+      }
+
+      .wrap {
+        padding: 16px;
+      }
+    }
+  
+/* =================== FOOTER SUPERSIM =================== */
+.ss-footer{background:#fff;border-top:1px solid #E5E7EB;padding:32px 20px 24px;text-align:center;font-family:"DM Sans",-apple-system,BlinkMacSystemFont,sans-serif;color:#6B7280;font-size:14px;line-height:1.6}
+.ss-footer-logo{margin-bottom:16px}
+.ss-footer-logo img{height:28px;width:auto;display:inline-block}
+.ss-footer-company{font-size:14px;font-weight:700;color:#111827;margin-bottom:4px}
+.ss-footer-addr{font-size:12px;color:#9CA3AF;margin-bottom:16px}
+.ss-footer-links{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:16px;padding-top:16px;border-top:1px solid #E5E7EB}
+.ss-footer-links a{color:#374151;text-decoration:none;font-size:12px;font-weight:500;cursor:pointer}
+.ss-footer-links a:hover{color:#F97316}
+.ss-footer-links span{opacity:.4;font-size:12px}
+.ss-footer-badges{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+.ss-footer-badges span{display:flex;align-items:center;gap:4px;font-size:11px;color:#6B7280;font-weight:500}
+.ss-footer-badges svg{width:14px;height:14px;color:#0F003D}
+.ss-dialog{border:0;padding:0;border-radius:20px;color:#111827;max-width:600px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.ss-dialog::backdrop{background:rgba(0,0,0,.5);backdrop-filter:blur(4px)}
+.ss-dialog-head{display:flex;justify-content:space-between;align-items:center;padding:24px 24px 20px;border-bottom:1px solid #E5E7EB}
+.ss-dialog-head h2{font-family:"DM Sans",sans-serif;font-size:20px;font-weight:700;margin:0}
+.ss-dialog-close{background:none;border:none;font-size:32px;color:#6B7280;cursor:pointer;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:all .2s;line-height:1;padding:0}
+.ss-dialog-close:hover{background:#F3F4F6;color:#111827}
+.ss-dialog-body{padding:24px;overflow-y:auto;max-height:70vh}
+.ss-dialog-body h3{font-size:17px;font-weight:700;color:#111827;margin:24px 0 12px}
+.ss-dialog-body h3:first-child{margin-top:0}
+.ss-dialog-body p{font-size:14px;line-height:1.7;color:#6B7280;margin-bottom:16px}
+.ss-dialog-body ul{margin:12px 0 16px 20px;padding:0}
+.ss-dialog-body li{font-size:14px;line-height:1.7;color:#6B7280;margin-bottom:8px}
+.ss-contact-item{display:flex;gap:16px;align-items:flex-start;padding:20px;background:#FAFBFC;border:1px solid #E5E7EB;border-radius:16px;margin-bottom:12px}
+.ss-contact-icon{width:48px;height:48px;background:#0F003D;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ss-contact-icon svg{color:#fff;width:24px;height:24px}
+.ss-contact-item h4{font-size:15px;font-weight:700;color:#111827;margin:0 0 4px}
+.ss-contact-item p{font-size:14px;color:#6B7280;margin:0}
+.ss-contact-note{margin-top:16px;padding:20px;background:#FAFBFC;border:1px solid #E5E7EB;border-radius:12px}
+.ss-contact-note p{font-size:13px;line-height:1.6;color:#374151;margin-bottom:8px}
+.ss-contact-note p:last-child{margin-bottom:0}
+.ss-contact-note strong{color:#0F003D}
+
+</style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="header-left">
+        <div class="menu-icon">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </div>
+        <img src="images/n1EeMY2SGwOj.png" alt="SuperSim" class="header-logo">
+      </div>
+      <div class="header-right">
+        <div class="user-info">
+          <span class="user-name" id="userName">Usuário</span>
+          <span class="user-cpf" id="userCpf">***.***.***-**</span>
+        </div>
+        <div class="user-icon-wrapper">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Great+Vibes&display=swap');
+    .ct-band{text-align:center;border:1px solid #e7e7ef;border-radius:12px;background:#fbfbfe;padding:14px 12px;margin-bottom:16px}
+    .ct-band .bt{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.8px;color:var(--accent);text-transform:uppercase}
+    .ct-band .bt svg{width:14px;height:14px}
+    .ct-band h2{font-size:15px;font-weight:700;color:var(--primary);margin:6px 0 2px}
+    .ct-band .bm{font-size:11.5px;color:var(--muted)}
+    .ct-band .bm b{color:var(--primary)}
+    .ct-sec{display:flex;align-items:center;gap:8px;margin:20px 0 10px}
+    .ct-sec::before,.ct-sec::after{content:"";height:1px;background:#ececf2;flex:1}
+    .ct-sec span{font-size:10.5px;font-weight:700;letter-spacing:.8px;color:var(--muted);text-transform:uppercase}
+    .ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .ct-cell{border:1px solid #ededf2;border-radius:10px;padding:9px 11px;background:#fff}
+    .ct-cell.hi{background:#fff6ef;border-color:#ffd9bd}
+    .ct-cell .cl{font-size:10.5px;color:var(--muted);letter-spacing:.2px}
+    .ct-cell .cv{font-size:15px;font-weight:700;color:var(--primary);margin-top:2px}
+    .ct-cell.hi .cv{color:var(--accent)}
+    .ct-cell.full{grid-column:1 / -1}
+    .ct-party2{display:grid;grid-template-columns:1fr;gap:8px}
+    .ct-pc{border:1px solid #ededf2;border-radius:10px;padding:10px 12px}
+    .ct-pc .r{font-size:10px;font-weight:700;letter-spacing:.5px;color:var(--accent);text-transform:uppercase}
+    .ct-pc .n{font-size:14px;font-weight:600;color:var(--primary);margin-top:3px}
+    .ct-pc .d{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.5}
+    .ct-cl{counter-reset:cl;margin-top:4px}
+    .ct-cli{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f3f3f7}
+    .ct-cli:last-child{border-bottom:none}
+    .ct-cli::before{counter-increment:cl;content:counter(cl);flex:0 0 auto;width:20px;height:20px;border-radius:6px;background:var(--primary);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
+    .ct-cli b{color:var(--primary);font-weight:700}
+    .ct-cli p{font-size:12.5px;color:#55555f;line-height:1.5}
+    .ct-cli p b.t{display:inline;color:var(--primary)}
+    .ct-seal{display:flex;gap:9px;align-items:flex-start;background:#f1faf2;border:1px solid #d7ead9;border-radius:12px;padding:11px 13px;margin-top:16px}
+    .ct-seal svg{width:19px;height:19px;color:var(--success);flex:0 0 auto;margin-top:1px}
+    .ct-seal p{font-size:12px;color:#15803d;line-height:1.5}
+    .ct-signlab{font-size:14px;color:var(--primary);font-weight:600;margin:22px 0 7px}
+    .ct-sigbox{border:1px solid #e3e3ea;border-radius:12px;background:#fdfdff;padding:13px 14px 9px;text-align:center;position:relative;overflow:hidden}
+    .ct-sigbox.signed{border-color:var(--success);background:#f6fdf8}
+    .ct-sig-cursive{font-family:'Great Vibes','Alex Brush',cursive;font-size:30px;line-height:1.1;color:#13124a;min-height:34px;opacity:.35;transition:opacity .5s}
+    .ct-sigbox.signed .ct-sig-cursive{opacity:1}
+    .ct-sig-line{border-bottom:1.5px solid #d7d7e0;margin:6px 10px 8px}
+    .ct-sig-meta{font-size:11px;color:var(--muted);line-height:1.5}
+    .ct-sig-meta b{color:var(--primary)}
+    .ct-sig-stamp{display:none;align-items:center;gap:4px;background:#e9f9ee;border:1px solid #bfe6cb;color:#15803d;font-size:10px;font-weight:700;padding:3px 10px;border-radius:20px;margin:0 auto 8px;width:fit-content}
+    .ct-sigbox.signed .ct-sig-stamp{display:flex}
+    .ct-sig-stamp svg{width:12px;height:12px}
+    .ct-chk{display:flex;align-items:center;gap:12px;margin:10px 0 0;padding:14px;border:1px solid #e7e7ef;border-radius:11px;background:#fff;font-size:13px;color:#44444f;line-height:1.4;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s}
+    .ct-chk:active{background:#f7f7fb}
+    .ct-chk:has(input:checked){border-color:#bfe6cb;background:#f6fdf8}
+    .ct-chk input{position:absolute;opacity:0;width:0;height:0}
+    .ct-chk .box{flex:0 0 auto;width:26px;height:26px;border:2px solid #cfcfd8;border-radius:7px;display:flex;align-items:center;justify-content:center;background:#fff;transition:background .15s,border-color .15s}
+    .ct-chk .box svg{width:16px;height:16px;color:#fff;opacity:0;transition:opacity .15s}
+    .ct-chk input:checked + .box{background:var(--success);border-color:var(--success)}
+    .ct-chk input:checked + .box svg{opacity:1}
+    .ct-chk input:focus-visible + .box{box-shadow:0 0 0 3px rgba(22,163,74,.22)}
+    #ctSubmit{width:100%;margin-top:14px}
+    #ctSubmit:disabled{opacity:.45;cursor:default}
+    .ct-lgpd{text-align:center;margin-top:12px}
+    .ct-ov{position:fixed;inset:0;background:rgba(15,0,61,.97);display:none;flex-direction:column;align-items:center;justify-content:center;z-index:9999;padding:30px}
+    .ct-ov.show{display:flex}
+    .ct-spin{width:54px;height:54px;border:4px solid rgba(255,255,255,.16);border-top-color:var(--accent);border-radius:50%;animation:ctspin 1s linear infinite}
+    @keyframes ctspin{to{transform:rotate(360deg)}}
+    .ct-ov h3{color:#fff;font-size:18px;font-weight:700;margin-top:22px;text-align:center}
+    .ct-ov p{color:#c9c6ee;font-size:13px;margin-top:8px;text-align:center}
+    .ct-ov .ok{width:62px;height:62px;border-radius:50%;background:var(--success);display:none;align-items:center;justify-content:center}
+    .ct-ov .ok svg{width:34px;height:34px;color:#fff}
+  </style>
+
+  <div class="wrap">
+
+    <div class="card" id="stepIntro">
+      <h1>Assinatura do contrato</h1>
+      <p class="lead">Falta só uma etapa: assinar o seu contrato de crédito para liberar o valor. É rápido e seguro.</p>
+      <div class="consent-list">
+        <div class="consent-item">
+          <div class="consent-icon green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+          <div><strong>Validade jurídica</strong><div class="small">Contrato oficial com assinatura eletrônica, válida conforme a MP 2.200-2/2001.</div></div>
+        </div>
+        <div class="consent-item">
+          <div class="consent-icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div>
+          <div><strong>Dados protegidos</strong><div class="small">Sua assinatura é registrada com data, hora e IP para garantir a autenticidade.</div></div>
+        </div>
+        <div class="consent-item">
+          <div class="consent-icon orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+          <div><strong>Rápido e simples</strong><div class="small">Leva menos de 1 minuto — basta confirmar a sua assinatura.</div></div>
+        </div>
+      </div>
+      <div class="small lgpd-note">Ao continuar, você concorda em assinar eletronicamente o Contrato de Crédito, conforme a LGPD.</div>
+      <div class="btn-row">
+        <button class="btn ghost" id="btnVoltar">Voltar</button>
+        <button class="btn primary" id="btnVerContrato">Ver e assinar contrato</button>
+      </div>
+    </div>
+
+    <div class="card hidden" id="stepContract">
+      <h1>Contrato de crédito</h1>
+      <p class="lead">Confira as condições abaixo e confirme a sua assinatura para liberar o empréstimo.</p>
+
+      <div class="ct-band">
+        <div class="bt"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg> Cédula de Crédito Bancário</div>
+        <h2>Empréstimo Pessoal</h2>
+        <div class="bm">Nº <b id="ctNum">—</b> · Emitida em <b id="ctDate">—</b> · São Paulo/SP</div>
+      </div>
+
+      <div class="ct-sec"><span>Quadro-resumo do crédito</span></div>
+      <div class="ct-grid">
+        <div class="ct-cell hi full"><div class="cl">Você vai receber (via PIX)</div><div class="cv" id="ctValor">—</div></div>
+        <div class="ct-cell"><div class="cl">Nº de parcelas</div><div class="cv" id="ctParc">—</div></div>
+        <div class="ct-cell"><div class="cl">Valor da parcela</div><div class="cv" id="ctParcVal">—</div></div>
+        <div class="ct-cell"><div class="cl">Taxa de juros</div><div class="cv" id="ctTaxa">0,49% a.m.</div></div>
+        <div class="ct-cell"><div class="cl">CET</div><div class="cv" id="ctCet">5,88% a.a.</div></div>
+        <div class="ct-cell"><div class="cl">1º vencimento</div><div class="cv" id="ctVenc">—</div></div>
+      </div>
+
+      <div class="ct-sec"><span>Conta para recebimento</span></div>
+      <div class="ct-grid">
+        <div class="ct-cell"><div class="cl">Banco</div><div class="cv" id="ctBanco">—</div></div>
+        <div class="ct-cell"><div class="cl">Chave PIX</div><div class="cv" id="ctPix" style="font-size:13px;word-break:break-all">—</div></div>
+      </div>
+
+      <div class="ct-sec"><span>Partes</span></div>
+      <div class="ct-party2">
+        <div class="ct-pc"><div class="r">Credora</div><div class="n">SuperSim Soluções Financeiras Ltda.</div><div class="d">CNPJ 30.680.829/0001-43 · Instituição de Pagamento autorizada pelo BACEN · Av. Paulista, 1000 — São Paulo/SP</div></div>
+        <div class="ct-pc"><div class="r">Contratante (emitente/devedor)</div><div class="n" id="ctCliente">—</div><div class="d">CPF <span id="ctCpf">—</span> · dados validados na etapa de identidade</div></div>
+      </div>
+
+      <div class="ct-sec"><span>Cláusulas</span></div>
+      <div class="ct-cl">
+        <div class="ct-cli"><p><b class="t">Objeto.</b> Concessão de crédito pessoal ao Contratante, nas condições do quadro-resumo acima.</p></div>
+        <div class="ct-cli"><p><b class="t">Liberação.</b> O valor é liberado via PIX na conta de titularidade do próprio Contratante.</p></div>
+        <div class="ct-cli"><p><b class="t">Pagamento.</b> Em parcelas mensais e sucessivas, a partir do 1º vencimento indicado.</p></div>
+        <div class="ct-cli"><p><b class="t">Encargos.</b> Taxa, CET e IOF já inclusos no quadro-resumo, conforme normas do BACEN.</p></div>
+        <div class="ct-cli"><p><b class="t">Quitação antecipada.</b> Permitida a qualquer momento, com desconto proporcional dos juros.</p></div>
+        <div class="ct-cli"><p><b class="t">Renegociação.</b> Em caso de imprevisto, condições facilitadas pelos canais oficiais da Credora.</p></div>
+        <div class="ct-cli"><p><b class="t">Assinatura eletrônica.</b> Válida nos termos do art. 10, §2º, da MP 2.200-2/2001.</p></div>
+        <div class="ct-cli"><p><b class="t">LGPD e foro.</b> Dados tratados conforme a Lei 13.709/2018; foro do domicílio do Contratante.</p></div>
+      </div>
+
+      <div class="ct-seal">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+        <p>Documento protegido por criptografia. Assinatura registrada com data, hora e IP para garantir a autenticidade.</p>
+      </div>
+
+      <div class="ct-signlab">Sua assinatura eletrônica</div>
+      <div class="ct-sigbox" id="ctSigbox">
+        <div class="ct-sig-stamp"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg> Assinado</div>
+        <div class="ct-sig-cursive" id="ctSigName">—</div>
+        <div class="ct-sig-line"></div>
+        <div class="ct-sig-meta">Assinatura eletrônica · CPF <span id="ctSigCpf">—</span> · <span id="ctSigDate">—</span></div>
+      </div>
+
+      <label class="ct-chk"><input type="checkbox" id="ctAgree"><span class="box"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg></span><span>Declaro que li e aceito o Contrato de Crédito.</span></label>
+      <label class="ct-chk"><input type="checkbox" id="ctConfirmSig"><span class="box"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg></span><span>Confirmo que esta é a minha assinatura eletrônica.</span></label>
+
+      <button class="btn primary" id="ctSubmit" disabled>Assinar contrato</button>
+      <div class="small lgpd-note ct-lgpd">Assinatura eletrônica · MP 2.200-2/2001</div>
+    </div>
+
+  </div>
+
+  <div class="ct-ov" id="ctOverlay">
+    <div class="ct-spin" id="ctSpin"></div>
+    <div class="ok" id="ctOk"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></div>
+    <h3 id="ctOvTitle">Validando assinatura…</h3>
+    <p id="ctOvSub">Registrando o contrato com segurança</p>
+  </div>
+
+  <script>
+  (function(){
+    function brl(n){ n=Number(n)||0; return 'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+    function ls(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+
+    var nome=(ls('nome')||'').trim();
+    var cpf=(ls('cpf')||'').replace(/\D/g,'');
+    var valor=parseFloat(ls('valorEmprestimo')||ls('selectedLoanAmount')||ls('approvedLoanAmount')||ls('creditoAprovadoValor')||'0');
+    if(!valor){ try{ valor=parseFloat(new URLSearchParams(location.search).get('valor')||'0'); }catch(e){} }
+    var parcelas=parseInt(ls('selectedInstallments')||'0',10);
+    var parcelaVal=parseFloat(ls('selectedMonthlyPayment')||'0');
+    var cpfFmt=cpf.length===11?cpf.substr(0,3)+'.'+cpf.substr(3,3)+'.'+cpf.substr(6,3)+'-'+cpf.substr(9,2):'—';
+    var d=new Date(),pad=function(x){return(x<10?'0':'')+x;};
+    var dataStr=pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear()+' '+pad(d.getHours())+':'+pad(d.getMinutes());
+    var venc=new Date(d.getTime()+30*86400000);
+    var total=(parcelaVal&&parcelas)?parcelaVal*parcelas:0;
+
+    try{
+      var un=document.getElementById('userName'); if(un&&nome) un.textContent=nome.split(' ')[0];
+      var uc=document.getElementById('userCpf'); if(uc&&cpf.length===11) uc.textContent=cpf.substr(0,3)+'.***.***-'+cpf.substr(9,2);
+    }catch(e){}
+
+    function set(id,v){ var e=document.getElementById(id); if(e) e.textContent=v; }
+    set('ctCliente',nome||'Cliente'); set('ctCpf',cpfFmt); set('ctSigName',nome||'Cliente'); set('ctSigCpf',cpfFmt); set('ctSigDate',dataStr);
+    set('ctValor',valor?brl(valor):'—'); set('ctParc',parcelas?(parcelas+'x'):'—'); set('ctParcVal',parcelaVal?brl(parcelaVal):'—');
+    set('ctBanco',(ls('banco')||'').trim()||'—'); set('ctPix',(ls('chave_pix')||'').trim()||'—');
+    set('ctTotal',total?brl(total):'—');
+    set('ctVenc',pad(venc.getDate())+'/'+pad(venc.getMonth()+1)+'/'+venc.getFullYear());
+    set('ctDate',pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear());
+    set('ctNum',(cpf.slice(-4)||'0000')+'-'+String(Date.now()).slice(-6));
+
+    var stepIntro=document.getElementById('stepIntro');
+    var stepContract=document.getElementById('stepContract');
+    var sigbox=document.getElementById('ctSigbox');
+    var agree=document.getElementById('ctAgree');
+    var submit=document.getElementById('ctSubmit');
+
+    document.getElementById('btnVoltar').addEventListener('click',function(){ history.back(); });
+    document.getElementById('btnVerContrato').addEventListener('click',function(){
+      stepIntro.classList.add('hidden'); stepContract.classList.remove('hidden'); window.scrollTo(0,0);
+    });
+    var confirmSig=document.getElementById('ctConfirmSig');
+    function updSubmit(){ submit.disabled=!(agree.checked && confirmSig.checked); }
+    agree.addEventListener('change',updSubmit);
+    confirmSig.addEventListener('change',function(){
+      if(confirmSig.checked) sigbox.classList.add('signed'); else sigbox.classList.remove('signed');
+      updSubmit();
+    });
+    // Sincroniza o estado caso o navegador restaure os checkboxes (reload/voltar) sem disparar change
+    if(confirmSig.checked) sigbox.classList.add('signed');
+    updSubmit();
+    submit.addEventListener('click',function(){
+      if(!agree.checked) return;
+      try{ localStorage.setItem('nbk_contract_signed','1'); localStorage.setItem('nbk_contract_signed_at',new Date().toISOString()); }catch(e){}
+      submit.disabled=true;
+      document.getElementById('ctOverlay').classList.add('show');
+      setTimeout(function(){
+        document.getElementById('ctSpin').style.display='none';
+        document.getElementById('ctOk').style.display='flex';
+        document.getElementById('ctOvTitle').textContent='Contrato assinado!';
+        document.getElementById('ctOvSub').textContent='Redirecionando…';
+        setTimeout(function(){ var p=new URLSearchParams(window.location.search); window.location.href='../7/'+(p.toString()?'?'+p.toString():''); },1200);
+      },2200);
+    });
+  })();
+  </script>
+
+
+
+
+<!-- FOOTER SUPERSIM -->
+<footer class="ss-footer">
+  <div class="ss-footer-logo"><img src="images/n1EeMY2SGwOj.png" alt="SuperSim"></div>
+  <p class="ss-footer-company">&copy; 2026 Pagamentos S.A &ndash; Instituição de Pagamento.</p>
+  <p class="ss-footer-addr">São Paulo, SP &ndash; CEP 05409-000</p>
+  <div class="ss-footer-links">
+    <a onclick="document.getElementById('ss-termos').showModal();return false;">Termos de Uso</a><span>&bull;</span>
+    <a onclick="document.getElementById('ss-privacidade').showModal();return false;">Política de Privacidade</a><span>&bull;</span>
+    <a onclick="document.getElementById('ss-contato').showModal();return false;">Contato</a>
+  </div>
+  <div class="ss-footer-badges">
+    <span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>SSL Seguro</span>
+    <span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>Dados protegidos</span>
+    <span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>Instituição regulada</span>
+  </div>
+</footer>
+
+<dialog id="ss-termos" class="ss-dialog">
+  <div class="ss-dialog-head"><h2>Termos de Uso</h2><button class="ss-dialog-close" onclick="this.closest('dialog').close()">&times;</button></div>
+  <div class="ss-dialog-body">
+    <h3>1. Aceitação dos Termos</h3>
+    <p>Ao acessar e utilizar os serviços da SuperSim, você concorda com estes Termos de Uso.</p>
+    <h3>2. Serviços Oferecidos</h3>
+    <p>A SuperSim é uma instituição financeira digital que oferece serviços de empréstimo pessoal com aprovação rápida e processo 100% online.</p>
+    <h3>3. Elegibilidade</h3>
+    <ul><li>Ser maior de 18 anos</li><li>Possuir CPF válido</li><li>Ter conta bancária ativa em seu nome</li></ul>
+  </div>
+</dialog>
+
+<dialog id="ss-privacidade" class="ss-dialog">
+  <div class="ss-dialog-head"><h2>Política de Privacidade</h2><button class="ss-dialog-close" onclick="this.closest('dialog').close()">&times;</button></div>
+  <div class="ss-dialog-body">
+    <h3>1. Coleta de Dados</h3>
+    <p>A SuperSim coleta dados pessoais, de contato, financeiros e de navegação.</p>
+    <h3>2. Seus Direitos (LGPD)</h3>
+    <ul><li>Acessar seus dados pessoais</li><li>Corrigir dados incompletos</li><li>Solicitar exclusão de dados</li></ul>
+  </div>
+</dialog>
+
+<dialog id="ss-contato" class="ss-dialog">
+  <div class="ss-dialog-head"><h2>Fale Conosco</h2><button class="ss-dialog-close" onclick="this.closest('dialog').close()">&times;</button></div>
+  <div class="ss-dialog-body">
+    <div class="ss-contact-item"><div class="ss-contact-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div><div><h4>Email</h4><p>contato@supersim.com.br</p></div></div>
+    <div class="ss-contact-item"><div class="ss-contact-icon"><svg fill="currentColor" viewBox="0 0 24 24" width="24" height="24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg></div><div><h4>ParceiroChat</h4><p>(11) 98765-4321</p></div></div>
+    <div class="ss-contact-note"><p><strong>CNPJ:</strong> 30.680.829/0001-43</p><p><strong>Razão Social:</strong> SuperSim Soluções Financeiras Ltda.</p></div>
+  </div>
+</dialog>
+
+<script>
+document.querySelectorAll(".ss-dialog").forEach(function(d){d.addEventListener("click",function(e){if(e.target===d)d.close();});});
+</script>
